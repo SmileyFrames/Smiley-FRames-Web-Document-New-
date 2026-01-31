@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smiley Integrated Media & Gaming Hub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+body{
+  color:#fff;
+  background:#000;
+}
+section{
+  padding:60px 8%;
+}
+.hero{
+  height:100vh;
+  background:
+  linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+  url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d');
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+.hero h1{
+  font-size:3rem;
+  margin-bottom:15px;
+}
+.hero p{
+  max-width:700px;
+  margin:auto;
+  opacity:.85;
+}
+.btn-group{
+  margin-top:30px;
+}
+.btn{
+  padding:15px 30px;
+  margin:10px;
+  border:none;
+  border-radius:30px;
+  background:#ffb703;
+  color:#000;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.3s;
+}
+.btn:hover{
+  transform:scale(1.05);
+}
+
+.page{
+  background:
+  linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.8)),
+  url('https://images.unsplash.com/photo-1485846234645-a62644f84728');
+  background-size:cover;
+  background-attachment:fixed;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:40px;
+  font-size:2.5rem;
+}
+
+.card{
+  background:rgba(255,255,255,.08);
+  padding:25px;
+  border-radius:20px;
+  margin-bottom:25px;
+}
+
+ul{
+  margin-left:20px;
+}
+
+input, select{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:10px;
+  border:none;
+}
+.qr{
+  margin-top:20px;
+  text-align:center;
+}
+.qr img{
+  width:200px;
+  border-radius:15px;
+}
+footer{
+  background:#000;
+  text-align:center;
+  padding:20px;
+  opacity:.7;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h1>Smiley Integrated Media & Gaming Hub</h1>
+    <p>Films | Wedding Photography | Gaming Tournaments  
+    One Brand – Unlimited Creativity</p>
+
+    <div class="btn-group">
+      <a href="#film"><button class="btn">Smiley Frames Productions</button></a>
+      <a href="#photo"><button class="btn">Smiley Frames Photography</button></a>
+      <a href="#game"><button class="btn">Smiley Gaming Hub</button></a>
+    </div>
+  </div>
+</section>
+
+<!-- FILM MAKING -->
+<section id="film" class="page">
+<h2>🎬 Smiley Frames Productions</h2>
+<div class="card">
+<p>
+We create cinematic short films, web series, ads and creative videos
+with professional cameras, lighting and storytelling.
+</p>
+<ul>
+<li>Short Films</li>
+<li>Web Series</li>
+<li>Commercial Ads</li>
+<li>Editing & Color Grading</li>
+</ul>
+</div>
+</section>
+
+<!-- WEDDING -->
+<section id="photo" class="page">
+<h2>📸 Smiley Frames Photography</h2>
+
+<div class="card">
+<h3>Wedding Basic Package – ₹45,000</h3>
+<ul>
+<li>Traditional Photography</li>
+<li>Traditional Videography</li>
+<li>Pre/Post Wedding – Free</li>
+<li>4K Video (Pendrive)</li>
+<li>1 Premium Album</li>
+<li>Unlimited Soft Copy</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Wedding Standard Package – ₹75,000</h3>
+<ul>
+<li>Traditional Photography</li>
+<li>Traditional Videography</li>
+<li>Candid Photography</li>
+<li>Pre/Post Wedding – Free</li>
+<li>4K Video (Pendrive)</li>
+<li>2 Premium Albums</li>
+<li>Unlimited Soft Copy</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Wedding Premium Package – ₹1,55,000</h3>
+<ul>
+<li>Traditional Photography</li>
+<li>Traditional Videography</li>
+<li>Candid Photography</li>
+<li>Candid Videography</li>
+<li>Drone Shots</li>
+<li>Pre/Post Wedding – Free</li>
+<li>4K Video (Pendrive)</li>
+<li>2 Premium Albums</li>
+<li>Unlimited Soft Copy</li>
+</ul>
+</div>
+</section>
+
+<!-- GAMING -->
+<section id="game" class="page">
+<h2>🎮 Smiley Gaming Hub</h2>
+
+<div class="card">
+<h3>Weekly Tournament Registration</h3>
+
+<form>
+<input type="text" placeholder="First Name" required>
+<input type="number" placeholder="Age" required>
+<input type="tel" placeholder="Phone Number" required>
+
+<select>
+<option>Select Game</option>
+<option>Free Fire</option>
+<option>PUBG</option>
+</select>
+
+<button class="btn" type="submit">Register</button>
+</form>
+
+<div class="qr">
+<p>Scan & Pay Entry Fee</p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=GPAY_QR_HERE">
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 Smiley Integrated Media & Gaming Hub
+</footer>
+
+</body>
+</html>
